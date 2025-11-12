@@ -1,0 +1,9 @@
+@echo off
+echo Starting Skill Gap Analysis Frontend...
+echo.
+echo Installing dependencies...
+call npm install
+echo.
+echo Starting development server...
+call npm start
+
